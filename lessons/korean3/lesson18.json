@@ -1,0 +1,342 @@
+{
+  "num": "18과",
+  "lesson": "18",
+  "title": "중고 소파를 사려다가 새 제품을 샀어요",
+  "en": "I was going to buy a used sofa, but I bought a new one instead",
+  "vocab": [
+    {
+      "theme": "가구 및 가전제품 · Furniture and appliances",
+      "items": [
+        {
+          "kw": "가스레인지",
+          "mean": "gas stove, cooktop",
+          "ex": "물이 끓으면 가스레인지의 불을 줄이세요.",
+          "exen": "When the water boils, turn down the gas stove."
+        },
+        {
+          "kw": "가습기",
+          "mean": "humidifier",
+          "ex": "겨울에는 방이 건조해서 가습기를 켜야 해요.",
+          "exen": "In winter the room is dry, so I have to run a humidifier."
+        },
+        {
+          "kw": "가전제품",
+          "mean": "home appliance",
+          "ex": "텔레비전, 세탁기 같은 가전제품은 오래돼서 이사할 때 바꿔야겠어요.",
+          "exen": "Appliances like the TV and washing machine are old, so I'll replace them when I move."
+        },
+        {
+          "kw": "냉장고",
+          "mean": "refrigerator",
+          "ex": "냉장고가 고장 나서 음식이 모두 상했어요.",
+          "exen": "The fridge broke down, so all the food spoiled."
+        },
+        {
+          "kw": "소파",
+          "mean": "sofa, couch",
+          "ex": "저녁 식사 후에 온 가족이 소파에 앉아 텔레비전을 봐요.",
+          "exen": "After dinner the whole family sits on the sofa and watches TV."
+        },
+        {
+          "kw": "식탁",
+          "mean": "dining table",
+          "ex": "우리 가족은 식구가 많아서 큰 식탁을 써요.",
+          "exen": "My family is large, so we use a big dining table."
+        },
+        {
+          "kw": "에어컨",
+          "mean": "air conditioner",
+          "ex": "후안 씨, 방이 너무 더운데 에어컨 좀 켜 주세요.",
+          "exen": "Juan, the room is too hot — please turn on the air conditioner."
+        },
+        {
+          "kw": "옷장",
+          "mean": "wardrobe, closet",
+          "ex": "내 방 옷장에는 옷이 가득해요.",
+          "exen": "The wardrobe in my room is full of clothes."
+        },
+        {
+          "kw": "전자레인지",
+          "mean": "microwave oven",
+          "ex": "국이 식어서 전자레인지에 데웠어요.",
+          "exen": "The soup had gone cold, so I heated it in the microwave."
+        },
+        {
+          "kw": "책장",
+          "mean": "bookshelf, bookcase",
+          "ex": "책이 많아져서 새 책장을 하나 사야 해요.",
+          "exen": "I have more books now, so I need to buy a new bookshelf."
+        },
+        {
+          "kw": "청소기",
+          "mean": "vacuum cleaner",
+          "ex": "오랜만에 청소를 하려고 청소기를 돌렸어요.",
+          "exen": "I ran the vacuum to clean for the first time in a while."
+        },
+        {
+          "kw": "탁자",
+          "mean": "table, side table",
+          "ex": "저는 꽃을 좋아해서 항상 탁자 위에 꽃병을 둬요.",
+          "exen": "I love flowers, so I always keep a vase on the table."
+        }
+      ]
+    },
+    {
+      "theme": "생활용품의 특징 · Characteristics of household goods",
+      "items": [
+        {
+          "kw": "대형",
+          "mean": "large-size, large-format",
+          "ex": "집에서 영화 보는 것을 좋아해서 대형 텔레비전을 샀어요.",
+          "exen": "I love watching movies at home, so I bought a large TV."
+        },
+        {
+          "kw": "맞추다",
+          "mean": "to fit together, assemble, put in place",
+          "ex": "새로 산 장난감의 부품을 이리저리 맞추어서 완성했다.",
+          "exen": "I fitted the new toy's parts together this way and that and finished it."
+        },
+        {
+          "kw": "소형",
+          "mean": "small-size, compact",
+          "ex": "소형 냉장고는 크기가 작아서 사무실에 두기 좋다.",
+          "exen": "A compact fridge is small, so it's good to keep in an office."
+        },
+        {
+          "kw": "신제품",
+          "mean": "new product, new model",
+          "ex": "고객님, 이게 새로 나온 신제품인데요. 화면도 더 크고 훨씬 가볍습니다.",
+          "exen": "Sir/Madam, this is the newly released model — the screen is bigger and it's much lighter."
+        },
+        {
+          "kw": "전원",
+          "mean": "power (switch/supply)",
+          "ex": "집에서 나올 때 컴퓨터 전원을 끄지 않은 것 같아요.",
+          "exen": "I think I didn't turn off the computer's power when I left home."
+        },
+        {
+          "kw": "중고",
+          "mean": "second-hand, used",
+          "ex": "카메라가 너무 비싸서 인터넷에서 중고를 샀어요.",
+          "exen": "Cameras were too expensive, so I bought a used one online."
+        },
+        {
+          "kw": "할인(하다/되다)",
+          "mean": "to discount, be discounted",
+          "ex": "가구 할인점에 가면 소파를 할인된 가격에 살 수 있습니다.",
+          "exen": "If you go to a furniture outlet, you can buy a sofa at a discounted price."
+        },
+        {
+          "kw": "흔하다",
+          "mean": "to be common, commonplace",
+          "ex": "이 옷장은 흔한 디자인이 아니라서 마음에 든다.",
+          "exen": "This wardrobe doesn't have a common design, so I like it."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "form": "-(으)려다가",
+      "tag": "was going to… but (changed course)",
+      "def_ko": "1. 어떤 행동에 대해 생각하거나 시도하다가 그 행동을 멈추거나 다른 행동을 하게 됨을 나타내는 표현. 2. 어떤 상황이나 상태가 이루어지거나 변화하는 과정에서 그 상황이 중단되거나 바뀜을 나타내는 표현.",
+      "def_en": "1. Shows that you intended or started to do something, then stopped or did something else instead. 2. Shows a situation that was developing but got interrupted or changed course.",
+      "ex": [
+        {
+          "ko": "자려다가 잠이 안 와서 책을 읽었어요.",
+          "en": "I was going to sleep, but I couldn't, so I read a book."
+        },
+        {
+          "ko": "공원에서 꽃을 꺾으려다가 '자연 보호'라는 표지판을 보고 참았어요.",
+          "en": "I was about to pick a flower in the park, but I saw a 'protect nature' sign and held back."
+        },
+        {
+          "ko": "오전에 비가 잠깐 내리려다가 말아서 우산은 안 가지고 나왔어요.",
+          "en": "It looked like it would rain briefly in the morning but didn't, so I came out without an umbrella."
+        },
+        {
+          "ko": "눈이 녹으려다가 날씨가 갑자기 추워지면서 다시 얼었어요.",
+          "en": "The snow was starting to melt, but the weather suddenly turned cold and it froze again."
+        }
+      ],
+      "info_ko": "동사와 결합한다.",
+      "info_en": "Combines with verbs. The subject of both clauses is normally the same.",
+      "table": {
+        "head": [
+          "기본형",
+          "활용"
+        ],
+        "rows": [
+          [
+            "먹다",
+            "먹으려다가"
+          ],
+          [
+            "오다",
+            "오려다가"
+          ],
+          [
+            "살다",
+            "살려다가"
+          ]
+        ]
+      }
+    },
+    {
+      "form": "-고 말다",
+      "tag": "ended up ~ing (unintended, regrettable)",
+      "def_ko": "의도하지 않은 상태에서 기대와 다르게 어떤 일이 진행되어 결국 안타깝게도 그 일이 일어났음을 나타내는 표현.",
+      "def_en": "Shows that something happened unintentionally and contrary to what you hoped — 'ended up ~ing', usually with a note of regret.",
+      "ex": [
+        {
+          "ko": "열심히 공부했지만 이번 시험에 떨어지고 말았어요.",
+          "en": "I studied hard, but I ended up failing this exam."
+        },
+        {
+          "ko": "어제 게임을 하다가 친구하고 싸우고 말았어요.",
+          "en": "I was playing a game yesterday and ended up fighting with my friend."
+        },
+        {
+          "ko": "살을 빼야 하는데 어젯밤에도 치킨을 먹고 말았어요.",
+          "en": "I need to lose weight, but last night I ended up eating chicken again."
+        }
+      ],
+      "info_ko": "동사와 결합한다.",
+      "info_en": "Combines with verbs.",
+      "table": {
+        "head": [
+          "기본형",
+          "활용"
+        ],
+        "rows": [
+          [
+            "먹다",
+            "먹고 말다"
+          ],
+          [
+            "오다",
+            "오고 말다"
+          ]
+        ]
+      }
+    },
+    {
+      "form": "-고 말겠다",
+      "tag": "I'm definitely going to… (determination)",
+      "def_ko": "의지를 나타내는 '-겠-'과 함께 쓰여 앞에 오는 말의 내용을 반드시 이루고자 함을 나타내는 표현.",
+      "def_en": "Used with the volitional -겠-, this expresses firm determination to achieve something — 'I will definitely ~, no matter what'.",
+      "ex": [
+        {
+          "ko": "올해는 꼭 담배를 끊고 말겠어요.",
+          "en": "This year I'm definitely going to quit smoking."
+        },
+        {
+          "ko": "내년에는 대학에 합격하고 말겠어요.",
+          "en": "Next year I'm going to get into university, no matter what."
+        },
+        {
+          "ko": "올해는 꼭 큰 집으로 이사하고 말겠어요.",
+          "en": "This year I'm definitely going to move to a bigger house."
+        }
+      ],
+      "info_ko": "동사와 결합한다. '-고 말다'와 형태는 같지만 뜻이 반대이니 주의할 것.",
+      "info_en": "Combines with verbs. Note the contrast: -고 말다 = an unwanted outcome, while -고 말겠다 = strong determination.",
+      "table": {
+        "head": [
+          "기본형",
+          "활용"
+        ],
+        "rows": [
+          [
+            "먹다",
+            "먹고 말겠다"
+          ],
+          [
+            "오다",
+            "오고 말겠다"
+          ]
+        ]
+      }
+    },
+    {
+      "form": "-는 반면",
+      "tag": "whereas, on the other hand",
+      "def_ko": "뒤 절의 내용이 앞 절의 내용과 반대됨을 나타내는 표현.",
+      "def_en": "Shows that the second clause contrasts with the first — 'whereas / while on the other hand'.",
+      "ex": [
+        {
+          "ko": "쯔엉 씨는 그림은 잘 그리는 반면 노래는 잘 못해요.",
+          "en": "Trương draws well, whereas he can't sing well."
+        },
+        {
+          "ko": "저는 키가 작은 반면 저희 오빠는 키가 커요.",
+          "en": "I'm short, whereas my older brother is tall."
+        },
+        {
+          "ko": "이 식당은 짜장면은 맛있는 반면 짬뽕은 맛이 별로예요.",
+          "en": "This restaurant's jjajangmyeon is tasty, while the jjamppong isn't great."
+        },
+        {
+          "ko": "샤오위 씨는 적극적인 반면 민국 씨는 소극적이에요.",
+          "en": "Xiaoyu is proactive, whereas Mingook is passive."
+        }
+      ],
+      "info_ko": "동사, 형용사, '명사+이다'와 결합한다.",
+      "info_en": "Combines with verbs, adjectives, and 명사+이다. Verbs take -는 반면; adjectives take -(으)ㄴ 반면.",
+      "table": {
+        "head": [
+          "품사",
+          "기본형",
+          "활용"
+        ],
+        "rows": [
+          [
+            "동사 · 받침 O",
+            "먹다",
+            "먹는 반면"
+          ],
+          [
+            "동사 · 받침 X",
+            "오다",
+            "오는 반면"
+          ],
+          [
+            "동사 · 받침 'ㄹ'",
+            "살다",
+            "사는 반면"
+          ],
+          [
+            "형용사 · 받침 O",
+            "작다",
+            "작은 반면"
+          ],
+          [
+            "형용사 · 받침 X",
+            "크다",
+            "큰 반면"
+          ],
+          [
+            "형용사 · 받침 'ㄹ'",
+            "길다",
+            "긴 반면"
+          ],
+          [
+            "형용사 · 있다/없다",
+            "재미있다",
+            "재미있는 반면"
+          ],
+          [
+            "(명사)이다 · 받침 O",
+            "학생",
+            "학생인 반면"
+          ],
+          [
+            "(명사)이다 · 받침 X",
+            "의사",
+            "의사인 반면"
+          ]
+        ]
+      }
+    }
+  ]
+}
