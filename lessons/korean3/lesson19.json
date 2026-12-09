@@ -1,0 +1,336 @@
+{
+  "num": "19과",
+  "lesson": "19",
+  "title": "한국 예절에 대하여 조언해 주세요",
+  "en": "Please give me advice about Korean etiquette",
+  "vocab": [
+    {
+      "theme": "인간관계 · Relationships",
+      "items": [
+        {
+          "kw": "상대방",
+          "mean": "the other person",
+          "ex": "상대방을 배려하지 않고 자기 말만 하면 안 된다.",
+          "exen": "You should not do all the talking without considering the other person."
+        },
+        {
+          "kw": "아랫사람",
+          "mean": "someone younger or junior in status",
+          "ex": "처음 만나면 아랫사람이 먼저 자신을 소개하는 것이 좋습니다.",
+          "exen": "When meeting for the first time, it is good for the junior person to introduce themselves first."
+        },
+        {
+          "kw": "윗사람",
+          "mean": "someone older or senior in status",
+          "ex": "쯔엉 씨, 윗사람이 먼저 식사를 시작한 뒤에 숟가락을 들어야죠.",
+          "exen": "Jjeueong, you should pick up your spoon after the senior person starts eating."
+        },
+        {
+          "kw": "인간관계",
+          "mean": "interpersonal relationships",
+          "ex": "정우는 인간관계가 좋아서 주변에 친구들이 많다.",
+          "exen": "Jeongu gets along well with people and has many friends."
+        },
+        {
+          "kw": "조언(하다)",
+          "mean": "advice; to advise",
+          "ex": "나는 평소에 도움을 필요로 하는 친구들에게 조언을 많이 해 주는 편이다.",
+          "exen": "I tend to give lots of advice to friends who need help."
+        },
+        {
+          "kw": "충고(하다)",
+          "mean": "advice, a warning; to advise or caution",
+          "ex": "언니는 내가 다른 사람에게 실수하지 않게 자주 충고를 해 준다.",
+          "exen": "My older sister often gives me advice so I do not make mistakes with other people."
+        },
+        {
+          "kw": "혼나다",
+          "mean": "to get scolded, to get into trouble",
+          "ex": "동생은 숙제를 안 해서 어머니께 혼났어요.",
+          "exen": "My younger sibling was scolded by our mother for not doing homework."
+        },
+        {
+          "kw": "혼내다",
+          "mean": "to scold someone",
+          "ex": "어머니는 숙제를 안 한 동생을 혼냈어요.",
+          "exen": "My mother scolded my younger sibling for not doing homework."
+        }
+      ]
+    },
+    {
+      "theme": "예절 · Etiquette",
+      "items": [
+        {
+          "kw": "공공장소",
+          "mean": "public place",
+          "ex": "공공장소에서는 담배를 피우면 안 됩니다.",
+          "exen": "You must not smoke in public places."
+        },
+        {
+          "kw": "공손하다",
+          "mean": "to be polite, respectful",
+          "ex": "어른이 주시는 물건은 두 손으로 공손하게 받아야 합니다.",
+          "exen": "You should respectfully receive things from elders with both hands."
+        },
+        {
+          "kw": "권하다",
+          "mean": "to recommend, offer, encourage",
+          "ex": "어머니는 집에 놀러 온 제 친구들에게 밥을 같이 먹자고 권하셨다.",
+          "exen": "My mother invited my visiting friends to eat with us."
+        },
+        {
+          "kw": "말씀드리다",
+          "mean": "to tell, to say (humble form)",
+          "ex": "어제 부모님께 유학을 가고 싶다고 말씀드렸어요.",
+          "exen": "Yesterday I told my parents that I wanted to study abroad."
+        },
+        {
+          "kw": "반말",
+          "mean": "casual, non-honorific speech",
+          "ex": "상대방이 나이가 어려도 처음 만났을 때는 반말을 하지 않는 것이 좋다.",
+          "exen": "Even if the other person is younger, it is better not to use casual speech when first meeting."
+        },
+        {
+          "kw": "뵙다",
+          "mean": "to see or meet (humble form)",
+          "ex": "부모님을 오랫동안 뵙지 못해서 다음 방학 때는 꼭 집에 가려고 해요.",
+          "exen": "I have not seen my parents for a long time, so I intend to go home next holiday."
+        },
+        {
+          "kw": "성함",
+          "mean": "name (honorific form of 이름)",
+          "ex": "제 어머니 성함은 이영숙입니다.",
+          "exen": "My mother’s name is Lee Yeongsuk."
+        },
+        {
+          "kw": "여쭙다",
+          "mean": "to ask (humble form)",
+          "ex": "선생님께 방학하는 날을 여쭙고 여행 계획을 세웠다.",
+          "exen": "I asked my teacher when the holidays began and made travel plans."
+        },
+        {
+          "kw": "연세",
+          "mean": "age (honorific form of 나이)",
+          "ex": "저는 버스에서 연세가 많으신 할아버지나 할머니께 항상 자리를 양보합니다.",
+          "exen": "I always give up my seat on the bus to elderly men or women."
+        },
+        {
+          "kw": "예절",
+          "mean": "etiquette, manners",
+          "ex": "지켜야 할 예절은 나라마다 조금씩 다르다.",
+          "exen": "The etiquette to follow differs a little from country to country."
+        },
+        {
+          "kw": "말을 놓다",
+          "mean": "to switch to casual speech",
+          "ex": "처음 만난 사람에게 말을 놓는 것은 예의 없는 행동이다.",
+          "exen": "Using casual speech with someone you have just met is rude."
+        },
+        {
+          "kw": "피해를 주다/입다",
+          "mean": "to cause harm or inconvenience / to suffer harm",
+          "ex": "다른 사람과 함께 이용하는 장소에서는 남에게 피해를 주지 않게 조심해야 한다.",
+          "exen": "In shared spaces, take care not to inconvenience others."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "form": "-던",
+      "tag": "used to… / was doing… (remembering the past)",
+      "def_ko": "앞말이 뒤의 말을 꾸미면서 과거의 일을 회상하거나 그 일이 완료되지 않았음을 나타내는 어미.",
+      "def_en": "Modifies a noun with a remembered past action or state. With actions it often describes something habitual or still in progress at the remembered time, as in “the school I used to attend” or “the paper I was reading”.",
+      "ex": [
+        {
+          "ko": "아침에 읽던 신문을 어디에 뒀지?",
+          "en": "Where did I put the newspaper I was reading this morning?"
+        },
+        {
+          "ko": "재미있게 보던 드라마가 끝나서 아쉽다.",
+          "en": "I am sad that the drama I had been enjoying has ended."
+        },
+        {
+          "ko": "여기가 제가 어릴 때 다니던 학교예요.",
+          "en": "This is the school I used to attend as a child."
+        },
+        {
+          "ko": "어제까지 따뜻하던 날씨가 갑자기 추워졌어요.",
+          "en": "The weather, which was warm until yesterday, suddenly turned cold."
+        },
+        {
+          "ko": "중학생이던 조카가 성인이 됐어요.",
+          "en": "My niece or nephew, who used to be a middle-school student, is now an adult."
+        }
+      ],
+      "info_en": "Attach -던 directly to verb or adjective stems, and -이던 to nouns (이 can be omitted after a vowel). Compare -았/었던, which looks back on a completed past event or a state more clearly separated from now. 읽던 책 is a book you were reading or used to read, while 읽었던 책 is a book you read before.",
+      "table": {
+        "head": [
+          "품사 / 형태",
+          "기본형",
+          "활용"
+        ],
+        "rows": [
+          [
+            "동사",
+            "먹다",
+            "먹던"
+          ],
+          [
+            "동사",
+            "오다",
+            "오던"
+          ],
+          [
+            "형용사",
+            "작다",
+            "작던"
+          ],
+          [
+            "형용사",
+            "크다",
+            "크던"
+          ],
+          [
+            "(명사)이다 · 받침 O",
+            "학생",
+            "학생이던"
+          ],
+          [
+            "(명사)이다 · 받침 X",
+            "의사",
+            "의사이던 / 의사던"
+          ]
+        ]
+      }
+    },
+    {
+      "form": "-는 탓에 / -(으)ㄴ 탓에",
+      "tag": "because of… (an unfavourable result)",
+      "def_ko": "앞에 오는 말이 뒤에 나오는 부정적인 결과에 대한 이유나 원인이 됨을 나타내는 표현.",
+      "def_en": "Blames an action or state for an undesirable result, as in “because of…” or “owing to…”. The result normally describes a problem or difficulty.",
+      "ex": [
+        {
+          "ko": "매일 밤에 아르바이트를 하는 탓에 피곤해요.",
+          "en": "I am tired because I work a part-time job every night."
+        },
+        {
+          "ko": "버스를 잘못 탄 탓에 약속에 늦었어요.",
+          "en": "I was late for the appointment because I took the wrong bus."
+        },
+        {
+          "ko": "눈이 나쁜 탓에 안경을 써요.",
+          "en": "I wear glasses because my eyesight is poor."
+        },
+        {
+          "ko": "학교 앞 식당은 학생들이 많은 탓에 조용히 밥을 먹기 힘들어요.",
+          "en": "It is difficult to eat quietly at the restaurant in front of school because there are so many students."
+        }
+      ],
+      "info_en": "Action verbs take -는 탓에 for an ongoing or habitual cause, and -(으)ㄴ 탓에 for a completed action. Adjectives take -(으)ㄴ 탓에, except 있다/없다 compounds, which take -는 탓에. A noun can take 탓에 directly, as in 날씨 탓에. Compare -덕분에 for a positive result.",
+      "table": {
+        "head": [
+          "품사 / 형태",
+          "기본형",
+          "활용"
+        ],
+        "rows": [
+          [
+            "동사 · 현재",
+            "먹다",
+            "먹는 탓에"
+          ],
+          [
+            "동사 · 현재",
+            "오다",
+            "오는 탓에"
+          ],
+          [
+            "동사 · 완료 / 받침 O",
+            "먹다",
+            "먹은 탓에"
+          ],
+          [
+            "동사 · 완료 / 받침 X",
+            "오다",
+            "온 탓에"
+          ],
+          [
+            "동사 · 완료 / 받침 ㄹ",
+            "살다",
+            "산 탓에"
+          ],
+          [
+            "형용사 · 받침 O",
+            "작다",
+            "작은 탓에"
+          ],
+          [
+            "형용사 · 받침 X",
+            "크다",
+            "큰 탓에"
+          ],
+          [
+            "형용사 · 받침 ㄹ",
+            "길다",
+            "긴 탓에"
+          ],
+          [
+            "형용사 · 없다",
+            "재미없다",
+            "재미없는 탓에"
+          ]
+        ]
+      }
+    },
+    {
+      "form": "에 대하여 / 에 대해 / 에 대한",
+      "tag": "about, regarding",
+      "def_ko": "앞의 말이 뒤에 나오는 행위의 대상이 됨을 나타내는 표현.",
+      "def_en": "Marks what an action, discussion or piece of information is about. 에 대하여 and 에 대해 go before a predicate, while 에 대한 modifies a noun.",
+      "ex": [
+        {
+          "ko": "이 글은 한국의 여행지에 대하여 조사한 것이다.",
+          "en": "This text presents research about travel destinations in Korea."
+        },
+        {
+          "ko": "다음 주에 볼 시험에 대해 안내하겠습니다.",
+          "en": "I will give you information about next week’s exam."
+        },
+        {
+          "ko": "이번 시간에는 한국의 계절에 대해서 이야기해 봅시다.",
+          "en": "Let’s talk about the seasons in Korea during this lesson."
+        },
+        {
+          "ko": "쯔엉 씨는 한국 음식에 대한 글을 썼어요.",
+          "en": "Jjeueong wrote a text about Korean food."
+        }
+      ],
+      "info_en": "Attach 에 대하여 or the shortened 에 대해 to a noun, regardless of its final consonant. 에 대해서 is also common. Before another noun, use 에 대한: 한국 음식에 대한 글 (“a text about Korean food”).",
+      "table": {
+        "head": [
+          "품사 / 형태",
+          "기본형",
+          "활용"
+        ],
+        "rows": [
+          [
+            "명사 · 받침 O",
+            "학생",
+            "학생에 대하여 / 학생에 대해"
+          ],
+          [
+            "명사 · 받침 X",
+            "의사",
+            "의사에 대하여 / 의사에 대해"
+          ],
+          [
+            "명사 앞에서",
+            "한국 음식",
+            "한국 음식에 대한 글"
+          ]
+        ]
+      }
+    }
+  ]
+}
