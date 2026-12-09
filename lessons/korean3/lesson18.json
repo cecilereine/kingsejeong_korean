@@ -138,29 +138,29 @@
   "grammar": [
     {
       "form": "-(으)려다가",
-      "tag": "was going to… but (changed course)",
+      "tag": "1. was going to… but…  /  2. was about to happen… but…",
       "def_ko": "1. 어떤 행동에 대해 생각하거나 시도하다가 그 행동을 멈추거나 다른 행동을 하게 됨을 나타내는 표현. 2. 어떤 상황이나 상태가 이루어지거나 변화하는 과정에서 그 상황이 중단되거나 바뀜을 나타내는 표현.",
-      "def_en": "1. Shows that you intended or started to do something, then stopped or did something else instead. 2. Shows a situation that was developing but got interrupted or changed course.",
+      "def_en": "1. Changed intention: someone plans or tries to do something, then stops or does something else instead. 2. Interrupted change: something is about to happen or a state is beginning to change, but that development stops or reverses. Meaning 2 does not require anyone’s intention, so it also describes weather and natural changes.",
       "ex": [
         {
           "ko": "자려다가 잠이 안 와서 책을 읽었어요.",
-          "en": "I was going to sleep, but I couldn't, so I read a book."
+          "en": "I was going to sleep, but I couldn't, so I read a book. (1 · changed intention)"
         },
         {
           "ko": "공원에서 꽃을 꺾으려다가 '자연 보호'라는 표지판을 보고 참았어요.",
-          "en": "I was about to pick a flower in the park, but I saw a 'protect nature' sign and held back."
+          "en": "I was about to pick a flower in the park, but I saw a 'protect nature' sign and held back. (1 · changed intention)"
         },
         {
           "ko": "오전에 비가 잠깐 내리려다가 말아서 우산은 안 가지고 나왔어요.",
-          "en": "It looked like it would rain briefly in the morning but didn't, so I came out without an umbrella."
+          "en": "It looked like it would rain briefly in the morning but didn't, so I came out without an umbrella. (2 · interrupted change)"
         },
         {
           "ko": "눈이 녹으려다가 날씨가 갑자기 추워지면서 다시 얼었어요.",
-          "en": "The snow was starting to melt, but the weather suddenly turned cold and it froze again."
+          "en": "The snow was starting to melt, but the weather suddenly turned cold and it froze again. (2 · interrupted change)"
         }
       ],
       "info_ko": "동사와 결합한다.",
-      "info_en": "Combines with verbs. The subject of both clauses is normally the same.",
+      "info_en": "Attaches to verbs: -으려다가 after a consonant, -려다가 after a vowel or ㄹ (keep ㄹ: 살다 → 살려다가). For meaning 1, the intended action and the replacement action normally have the same subject. Meaning 2 can describe an unintended process, such as rain beginning or snow melting, and the following clause can introduce a different cause or subject.",
       "table": {
         "head": [
           "기본형",
