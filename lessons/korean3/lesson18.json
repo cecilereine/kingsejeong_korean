@@ -184,76 +184,83 @@
     },
     {
       "form": "-고 말다",
-      "tag": "ended up ~ing (unintended, regrettable)",
-      "def_ko": "의도하지 않은 상태에서 기대와 다르게 어떤 일이 진행되어 결국 안타깝게도 그 일이 일어났음을 나타내는 표현.",
-      "def_en": "Shows that something happened unintentionally and contrary to what you hoped — 'ended up ~ing', usually with a note of regret.",
+      "tag": "1. ended up doing… / 2. will definitely do…",
+      "def_ko": "1. 의도나 기대와 다르게 결국 어떤 일이 일어났음을 나타내며, 흔히 아쉬움이나 후회를 나타내는 표현. 2. -겠-과 함께 쓰여 어떤 일을 반드시 이루겠다는 강한 의지나 결심을 나타내는 표현.",
+      "def_en": "1. Eventual outcome: something ends up happening, often against one’s wishes and with regret. 2. Determination: with -겠-, expresses a firm resolve to accomplish something — “I will definitely…” or “I will… no matter what”.",
       "ex": [
         {
           "ko": "열심히 공부했지만 이번 시험에 떨어지고 말았어요.",
-          "en": "I studied hard, but I ended up failing this exam."
+          "en": "I studied hard, but I ended up failing this exam. (1 · outcome)"
         },
         {
           "ko": "어제 게임을 하다가 친구하고 싸우고 말았어요.",
-          "en": "I was playing a game yesterday and ended up fighting with my friend."
+          "en": "I was playing a game yesterday and ended up fighting with my friend. (1 · outcome)"
         },
         {
           "ko": "살을 빼야 하는데 어젯밤에도 치킨을 먹고 말았어요.",
-          "en": "I need to lose weight, but last night I ended up eating chicken again."
-        }
-      ],
-      "info_ko": "동사와 결합한다.",
-      "info_en": "Combines with verbs.",
-      "table": {
-        "head": [
-          "기본형",
-          "활용"
-        ],
-        "rows": [
-          [
-            "먹다",
-            "먹고 말다"
-          ],
-          [
-            "오다",
-            "오고 말다"
-          ]
-        ]
-      }
-    },
-    {
-      "form": "-고 말겠다",
-      "tag": "I'm definitely going to… (determination)",
-      "def_ko": "의지를 나타내는 '-겠-'과 함께 쓰여 앞에 오는 말의 내용을 반드시 이루고자 함을 나타내는 표현.",
-      "def_en": "Used with the volitional -겠-, this expresses firm determination to achieve something — 'I will definitely ~, no matter what'.",
-      "ex": [
+          "en": "I need to lose weight, but last night I ended up eating chicken again. (1 · outcome)"
+        },
         {
           "ko": "올해는 꼭 담배를 끊고 말겠어요.",
-          "en": "This year I'm definitely going to quit smoking."
+          "en": "This year I'm definitely going to quit smoking. (2 · determination)"
         },
         {
           "ko": "내년에는 대학에 합격하고 말겠어요.",
-          "en": "Next year I'm going to get into university, no matter what."
+          "en": "Next year I'm going to get into university, no matter what. (2 · determination)"
         },
         {
           "ko": "올해는 꼭 큰 집으로 이사하고 말겠어요.",
-          "en": "This year I'm definitely going to move to a bigger house."
+          "en": "This year I'm definitely going to move to a bigger house. (2 · determination)"
         }
       ],
-      "info_ko": "동사와 결합한다. '-고 말다'와 형태는 같지만 뜻이 반대이니 주의할 것.",
-      "info_en": "Combines with verbs. Note the contrast: -고 말다 = an unwanted outcome, while -고 말겠다 = strong determination.",
+      "info_ko": "동사 어간에 받침과 관계없이 -고 말다를 붙인다. 결과는 주로 -고 말았다, 결심은 -고 말겠다로 나타낸다.",
+      "info_en": "Attach -고 말다 to an action verb stem, with or without a final consonant. Meaning 1 commonly uses -고 말았다 → -고 말았어요 (an outcome that happened). Meaning 2 uses -고 말겠다 → -고 말겠어요 (a strong resolve), often with 꼭 or 반드시. 말겠어요 is the polite form of 말겠다.",
       "table": {
         "head": [
           "기본형",
-          "활용"
+          "뜻 1 · 결과 / Outcome",
+          "뜻 2 · 결심 / Determination"
         ],
         "rows": [
           [
             "먹다",
+            "먹고 말았다",
             "먹고 말겠다"
           ],
           [
-            "오다",
-            "오고 말겠다"
+            "사다",
+            "사고 말았다",
+            "사고 말겠다"
+          ],
+          [
+            "끊다",
+            "끊고 말았다",
+            "끊고 말겠다"
+          ],
+          [
+            "가다",
+            "가고 말았다",
+            "가고 말겠다"
+          ]
+        ]
+      },
+      "table2": {
+        "caption": "문체별 형태 · Plain and polite forms (same meaning)",
+        "head": [
+          "용법 · Usage",
+          "평서형 · Plain",
+          "해요체 · Polite"
+        ],
+        "rows": [
+          [
+            "1 · 이미 일어난 결과 / Outcome",
+            "-고 말았다",
+            "-고 말았어요"
+          ],
+          [
+            "2 · 강한 결심 / Determination",
+            "-고 말겠다",
+            "-고 말겠어요"
           ]
         ]
       }
