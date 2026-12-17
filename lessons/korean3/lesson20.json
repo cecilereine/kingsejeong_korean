@@ -1,0 +1,395 @@
+{
+  "num": "20과",
+  "lesson": "20",
+  "title": "내일 회의 준비는 다 됐어요?",
+  "en": "Are we all set for tomorrow’s meeting?",
+  "vocab": [
+    {
+      "theme": "직장 · Workplace",
+      "items": [
+        {
+          "kw": "과장",
+          "mean": "section manager, section chief",
+          "ex": "박 과장은 사원들을 가족처럼 잘 챙겨 준다.",
+          "exen": "Section Manager Park takes good care of the staff as if they were family."
+        },
+        {
+          "kw": "대리",
+          "mean": "assistant manager (a company rank)",
+          "ex": "대한 씨가 입사한 지 3년 만에 대리가 됐어요.",
+          "exen": "Daehan became an assistant manager three years after joining the company."
+        },
+        {
+          "kw": "동료",
+          "mean": "colleague, coworker",
+          "ex": "3년 동안 같은 직장에서 함께 일하면서 동료들과 가까워졌어요.",
+          "exen": "I grew close to my colleagues while working with them at the same workplace for three years."
+        },
+        {
+          "kw": "부장",
+          "mean": "department manager, department head",
+          "ex": "김철수 씨는 과장이 된 지 일 년 만에 부장으로 고속으로 승진했다.",
+          "exen": "Kim Cheolsu was rapidly promoted to department head just one year after becoming a section manager."
+        },
+        {
+          "kw": "부하 직원",
+          "mean": "subordinate, staff member under a supervisor",
+          "ex": "상사는 부하 직원들을 잘 이끌어야 한다.",
+          "exen": "A supervisor should lead their staff well."
+        },
+        {
+          "kw": "상사",
+          "mean": "superior, supervisor, boss",
+          "ex": "김 대리는 상사인 이 부장과 5년 동안 함께 일했다.",
+          "exen": "Assistant Manager Kim worked with his supervisor, Department Head Lee, for five years."
+        },
+        {
+          "kw": "신입 사원",
+          "mean": "new employee, new recruit",
+          "ex": "올해 우리 회사에 신입 사원이 5명 들어왔어요.",
+          "exen": "Five new employees joined our company this year."
+        }
+      ]
+    },
+    {
+      "theme": "사무 · Office work",
+      "items": [
+        {
+          "kw": "검토하다",
+          "mean": "to review, to examine",
+          "ex": "김 대리가 작성한 보고서를 부장님께서 검토하고 계십니다.",
+          "exen": "The department head is reviewing the report written by Assistant Manager Kim."
+        },
+        {
+          "kw": "명함",
+          "mean": "business card",
+          "ex": "올해 회사에 들어가서 드디어 제 명함이 생겼어요.",
+          "exen": "I joined the company this year and finally got my own business cards."
+        },
+        {
+          "kw": "번역",
+          "mean": "translation",
+          "ex": "미카 씨는 회사에서 일본어를 한국어로 번역하는 일을 해요.",
+          "exen": "Mika translates Japanese into Korean at work."
+        },
+        {
+          "kw": "보고서",
+          "mean": "report (a document)",
+          "ex": "작년 사업에 대한 내용을 정리하여 부장님께 보고서를 제출했다.",
+          "exen": "I compiled information about last year’s business activities and submitted a report to the department head."
+        },
+        {
+          "kw": "보고하다",
+          "mean": "to report, to give a report",
+          "ex": "다음 회의 때 신제품에 대한 고객들의 반응에 대해 보고해 주세요.",
+          "exen": "Please report on customers’ reactions to the new product at the next meeting."
+        },
+        {
+          "kw": "의논하다",
+          "mean": "to discuss, to consult with someone",
+          "ex": "문제를 해결하기 위해서는 혼자서 생각하는 것보다 여러 사람과 의논하는 것이 더 좋아요.",
+          "exen": "To solve a problem, it is better to discuss it with several people than to think about it alone."
+        },
+        {
+          "kw": "작성하다",
+          "mean": "to write, to draw up, to prepare (a document)",
+          "ex": "회의가 끝난 후에 회의 내용을 정리해 회의록을 작성했어요.",
+          "exen": "After the meeting, I organised what was discussed and wrote the minutes."
+        },
+        {
+          "kw": "조사하다",
+          "mean": "to investigate, to research",
+          "ex": "내년 사업 계획서를 쓰기 위해서 필요한 정보를 조사했어요.",
+          "exen": "I researched the information needed to write next year’s business plan."
+        },
+        {
+          "kw": "참고하다",
+          "mean": "to refer to, to consult (a source)",
+          "ex": "작년 자료를 참고해서 올해 신입 사원 교육을 준비했다.",
+          "exen": "I referred to last year’s materials to prepare this year’s training for new employees."
+        },
+        {
+          "kw": "협력하다",
+          "mean": "to cooperate, to collaborate",
+          "ex": "이번 프로젝트는 여러 회사가 협력하여 완성했다.",
+          "exen": "Several companies collaborated to complete this project."
+        },
+        {
+          "kw": "화상 회의",
+          "mean": "video conference, video meeting",
+          "ex": "요즘은 외국에 직접 가지 않고 외국 회사와 주로 화상 회의를 한다.",
+          "exen": "These days we mainly hold video meetings with overseas companies instead of travelling abroad in person."
+        },
+        {
+          "kw": "회의록",
+          "mean": "meeting minutes",
+          "ex": "오늘 회의 때 제가 발표를 할 테니 김 대리는 회의록을 써 주세요.",
+          "exen": "I will give the presentation at today’s meeting, so Assistant Manager Kim, please take the minutes."
+        },
+        {
+          "kw": "의견을 모으다",
+          "mean": "to gather opinions, to pool ideas",
+          "ex": "여러 사람의 의견을 모아서 모임 장소와 날짜를 결정했다.",
+          "exen": "We gathered everyone’s opinions and decided on a place and date for the gathering."
+        },
+        {
+          "kw": "조언을 구하다",
+          "mean": "to seek advice",
+          "ex": "후배가 선배에게 회사 생활에 대해 조언을 구했다.",
+          "exen": "A junior colleague sought advice from a senior colleague about working life."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "form": "-는다거나 / -ㄴ다거나 / -다거나 / (이)라거나",
+      "tag": "do things like A or B / for example… or…",
+      "def_ko": "두 가지 이상의 사실을 나열하여 앞에 오는 말이 뒤에 오는 내용을 대신할 수 있는 일임을 나타내는 연결 어미.",
+      "def_en": "Lists two or more possible alternatives or examples. Often repeated as A-다거나 B-다거나 하다, meaning “do things like A or B”.",
+      "ex": [
+        {
+          "dia": "가:",
+          "ko": "주말에 보통 뭐 해요?",
+          "en": "What do you usually do at the weekend?"
+        },
+        {
+          "dia": "나:",
+          "ko": "집에서 책을 읽는다거나 드라마를 본다거나 해요.",
+          "en": "I do things like read books or watch dramas at home."
+        },
+        {
+          "dia": "가:",
+          "ko": "보통 명절에 뭐 해요?",
+          "en": "What do you usually do during traditional holidays?"
+        },
+        {
+          "dia": "나:",
+          "ko": "친척을 만난다거나 가족과 여행한다거나 해요.",
+          "en": "I do things like meet relatives or travel with my family."
+        },
+        {
+          "dia": "가:",
+          "ko": "그 병에 걸리면 어떻게 돼요?",
+          "en": "What happens if you get that illness?"
+        },
+        {
+          "dia": "나:",
+          "ko": "피곤하면 머리가 어지럽다거나 귀가 잘 안 들린다거나 해요.",
+          "en": "When you are tired, you may have symptoms such as dizziness or difficulty hearing."
+        },
+        {
+          "dia": "가:",
+          "ko": "요즘 아이들은 어떤 직업을 갖고 싶어 해요?",
+          "en": "What jobs do children want to have these days?"
+        },
+        {
+          "dia": "나:",
+          "ko": "배우라거나 가수와 같은 연예인이 되고 싶어 해요.",
+          "en": "They want to become entertainers such as actors or singers."
+        }
+      ],
+      "info_ko": "동사, 형용사, 명사+이다와 결합한다. 현재 동사는 -는다거나/-ㄴ다거나, 형용사는 -다거나, 명사는 (이)라거나를 쓴다.",
+      "info_en": "Present-tense action verbs take -는다거나 after a consonant and -ㄴ다거나 after a vowel or ㄹ (drop ㄹ). Descriptive verbs take -다거나. Nouns take -이라거나 after a consonant or -라거나 after a vowel. Compare -거나, which also connects alternatives.",
+      "table": {
+        "head": [
+          "품사 / 형태",
+          "기본형",
+          "활용"
+        ],
+        "rows": [
+          [
+            "동사 · 받침 O",
+            "먹다",
+            "먹는다거나"
+          ],
+          [
+            "동사 · 받침 X",
+            "오다",
+            "온다거나"
+          ],
+          [
+            "동사 · 받침 ㄹ",
+            "살다",
+            "산다거나"
+          ],
+          [
+            "형용사",
+            "작다",
+            "작다거나"
+          ],
+          [
+            "형용사",
+            "크다",
+            "크다거나"
+          ],
+          [
+            "(명사)이다 · 받침 O",
+            "학생",
+            "학생이라거나"
+          ],
+          [
+            "(명사)이다 · 받침 X",
+            "의사",
+            "의사라거나"
+          ]
+        ]
+      }
+    },
+    {
+      "form": "-게 하다",
+      "tag": "1. make / let someone do…  /  2. make something become…",
+      "def_ko": "1. 다른 사람에게 어떤 일을 시키거나 허락함을 나타내는 표현. 2. 어떤 사물이 어떤 상태가 되도록 만듦을 나타내는 표현.",
+      "def_en": "1. Causes someone to do an action, by making them do it or allowing them to do it. 2. Causes someone or something to be in a particular state, as in “make the room dark” or “make me sad”.",
+      "ex": [
+        {
+          "ko": "엄마가 아이를 일찍 자게 했다.",
+          "en": "The mother made the child go to bed early. (1 · causing an action)"
+        },
+        {
+          "ko": "교실이 너무 더워서 선생님께서 지훈이한테 창문을 열게 했어요.",
+          "en": "The classroom was so hot that the teacher had Jihun open the window. (1 · causing an action)"
+        },
+        {
+          "ko": "잠을 잘 때 방을 어둡게 해야 푹 잘 수 있습니다.",
+          "en": "You need to make the room dark to sleep soundly. (2 · causing a state)"
+        },
+        {
+          "ko": "텔레비전에서 본 불쌍한 아이들의 모습이 제 마음을 아프게 해요.",
+          "en": "The sight of the unfortunate children I saw on TV makes my heart ache. (2 · causing a state)"
+        }
+      ],
+      "info_ko": "뜻 1은 동사와, 뜻 2는 형용사와 결합한다. 받침에 관계없이 -게 하다를 쓴다.",
+      "info_en": "Attach -게 하다 directly to the stem, regardless of its final consonant. Meaning 1 uses action verbs. The person doing the action can be marked with 을/를 or 에게/한테. Context determines whether it means “make” or “let”. Meaning 2 uses descriptive verbs. Conjugate 하다 at the end: -게 해요 / -게 했어요.",
+      "table": {
+        "head": [
+          "품사 / 형태",
+          "기본형",
+          "활용"
+        ],
+        "rows": [
+          [
+            "뜻 1 · 동사",
+            "먹다",
+            "먹게 하다"
+          ],
+          [
+            "뜻 1 · 동사",
+            "오다",
+            "오게 하다"
+          ],
+          [
+            "뜻 1 · 동사",
+            "자다",
+            "자게 하다"
+          ],
+          [
+            "뜻 1 · 동사",
+            "열다",
+            "열게 하다"
+          ]
+        ]
+      },
+      "table2": {
+        "caption": "뜻 2 · 상태의 변화 / Making something become a certain way",
+        "head": [
+          "기본형",
+          "활용",
+          "뜻 · Meaning"
+        ],
+        "rows": [
+          [
+            "작다",
+            "작게 하다",
+            "make it small"
+          ],
+          [
+            "크다",
+            "크게 하다",
+            "make it big"
+          ],
+          [
+            "어둡다",
+            "어둡게 하다",
+            "make it dark"
+          ],
+          [
+            "아프다",
+            "아프게 하다",
+            "make someone hurt / cause pain"
+          ]
+        ]
+      }
+    },
+    {
+      "form": "보고",
+      "tag": "to someone (conversational particle)  ·  부가 문법 (Additional grammar)",
+      "extra": true,
+      "def_ko": "구어에서 앞에 오는 말이 문장에서 주어가 하는 행동의 대상임을 나타내는 조사.",
+      "def_en": "A conversational particle attached to a person or pronoun to mark who is addressed, told something, or asked to do something. In these contexts it is similar to 에게 or 한테.",
+      "ex": [
+        {
+          "dia": "가:",
+          "ko": "아까 선생님께서 후안 씨에게 뭐라고 하셨어요?",
+          "en": "What did the teacher say to Juan earlier?"
+        },
+        {
+          "dia": "나:",
+          "ko": "저보고 한국 신문을 많이 읽으라고 하셨어요.",
+          "en": "The teacher told me to read Korean newspapers often."
+        },
+        {
+          "dia": "가:",
+          "ko": "가영 씨가 저보고 한국 사람 같다고 말했어요.",
+          "en": "Gayeong told me that I seem like a Korean person."
+        },
+        {
+          "dia": "나:",
+          "ko": "아마 쯔엉 씨가 한국어도 잘하고 한국 음식도 잘 먹어서 그런가 봐요.",
+          "en": "Perhaps that is because you speak Korean well and enjoy Korean food."
+        },
+        {
+          "dia": "가:",
+          "ko": "대한 씨, 민국 씨가 청소를 하네요.",
+          "en": "Daehan, Minguk is cleaning."
+        },
+        {
+          "dia": "나:",
+          "ko": "방이 좀 지저분해서 제가 동생보고 청소하라고 시켰어요.",
+          "en": "The room was a little messy, so I told my younger sibling to clean it."
+        }
+      ],
+      "info_ko": "명사에 붙는다. 받침과 관계없이 보고를 붙여 쓴다.",
+      "info_en": "Attach 보고 directly to a noun or pronoun, with no space: 학생보고, 의사보고, 저보고. It commonly occurs with 말하다, 하다, 묻다 and reported commands. This particle is distinct from 보다 + -고 (“see and…”), as in 영화를 보고.",
+      "table": {
+        "head": [
+          "품사 / 형태",
+          "기본형",
+          "활용"
+        ],
+        "rows": [
+          [
+            "명사 · 받침 O",
+            "학생",
+            "학생보고"
+          ],
+          [
+            "명사 · 받침 X",
+            "의사",
+            "의사보고"
+          ],
+          [
+            "대명사",
+            "저",
+            "저보고"
+          ],
+          [
+            "명사",
+            "동생",
+            "동생보고"
+          ]
+        ]
+      }
+    }
+  ]
+}
